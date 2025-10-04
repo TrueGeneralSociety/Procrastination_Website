@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>Distractions - Reaction Game</title>
+    
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>Reaction Game</h1>
+            <img src="icons/tracking.svg" alt="An eye keeping track">
+        </header>
+
+        <div class="container">
+            <nav>
+                <div>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li>Reaction Game</li>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="animals.html">Animals</a></li>
+                        <li><a href="miscellaneous.html">Miscellaneous</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <main>
+                <h2>Welcome to the Reaction Game</h2>
+                <p>Test your reflexes and see how quickly you can react to changing holes!</p>
+                <p>Click the "Play" button to start the game.</p>
+
+                <h2>Instructions:</h2>
+                <ul>
+                    <li>When "Play" is pressed, a randomly generated set of holes is created on the map.</li>
+                    <li>When a hole changes colour, quickly press it to earn a point before it disappears.</li>
+                    <li>When "Red mode" is activated, a red hole can spawn which if clicked will deduct a point</li>
+                    <li>Press "Reset" to end current game or start new game.</li>
+                </ul>
+
+                <div id="gameContainer">
+                    <canvas id="myCanvas" width="800" height="600" style="border: 1px solid black"></canvas>
+                    <br>
+                    <input type="button" value="Play" id="Play">
+                    <input type="button" value="Reset" id="Reset" disabled>
+                    <select id="difficultySelect">
+                        <option value="">--Set Difficulty--</option>
+                        <option value="Very Easy">Very Easy</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Normal">Normal</option>
+                        <option value="Hard">Hard</option>
+                        <option value="Very Hard">Very Hard</option>
+                    </select>
+                    <select id="numRounds">
+                        <option value="">--Set Number of Rounds--</option>
+                        <option value="5">5</option>
+                        <option value="10">10</option>
+                        <option value="15">15</option>
+                        <option value="20">20</option>
+                    </select>
+                    <label for="redMode" style="color: red;">Red mode:</label>
+                    <input type="checkbox" id="redMode">
+                </div>
+            </main>
+
+            <aside>
+                <h4>Did you know?</h4>
+                <p>
+                    Playing games can improve your cognitive skills, hand-eye coordination, and reaction time. <br>
+                    So go ahead, play the game and give your brain a workout! <br>
+
+                    But, well, if you ever decide you want to go back to being productive again,
+                    you can click the button below to get assistance. <br>
+                    
+                    <span class="disclaimer">
+                        <strong>Disclaimer:</strong> Clicking the button may result in a sudden urge to do work,
+                        and a decrease in the amount of time spent on this site. <br>
+                        
+                        <strong>Disclaimer 2:</strong> This website is not sponsored or affiliated with the site you will be redirected to.
+                    </span>
+                </p>
+                <a href="https://procrastination.com/">Help me be productive</a>
+            </aside>
+        </div>
+
+        <footer>
+            <p>
+                This site is proudly powered by fleeting motivation and an overdeveloped love of tabs. 
+                Built not to help you do things, but to help you do <i>nothing</i> beautifully. <br>
+                Samien Munwar, 2025 <br>
+            </p>
+        </footer>
+    </div>
+
+    <script src="scripts/reactiongame.js"></script>
+</body>
+
+</html>

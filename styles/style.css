@@ -1,0 +1,206 @@
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+header{
+    background-color: darkcyan;
+    color: black;
+    padding: 10px 0;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header img{
+    width: 50px;
+    height: auto;
+    margin-right: 50px;
+    box-shadow: none;
+}
+header h1{
+    font-size: 2em;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 50px;
+}
+h2, h3, h4{
+    color: darkred;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+}
+footer{
+    background-color: darkcyan;
+    color: burlywood;
+    padding: 10px 20% 10px 20%;
+    text-align: center;
+    font-size: 0.7em;
+    font-family: 'Courier New', Courier, monospace;
+}
+p{
+    font-size: 1.2em;
+    line-height: 1.5em;
+    margin-bottom: 10px;
+    display: block;
+}
+.wrapper{
+    display: block;
+    box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.5);
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+main{
+    padding: 20px;
+    background-color: white;
+    margin: 0 10px 0 10px;
+    width: 60%;
+}
+aside{
+    padding: 20px;
+    background-color: beige;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+aside a{
+    text-decoration: none;
+    text-align: center;
+    background-color: darkcyan;
+    color: white;
+    border: none;
+    padding: 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 2em;
+    position: sticky;
+    top: 20px;
+}
+figure{
+    margin-bottom: 20px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+figcaption{
+    font-size: 0.8em;
+    color: gray;
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+}
+nav{
+    background-color: #333;
+    width: 20%;
+    padding: 10px 10px 0 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.2em;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: flex-start;
+}
+nav div{
+    background-color: bisque;
+    border-radius: 20%;
+    padding: 20px;
+    overflow: hidden;
+}
+nav ul{
+    list-style: none;
+}
+nav li{
+    margin-bottom: 20px;
+}
+nav a{
+    text-decoration: none;
+    color: blue;
+    cursor: pointer;
+}
+nav a:visited{
+    color: blue;
+}
+canvas{
+    width: 100%;
+    aspect-ratio: 4/3;
+}
+img{
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 400px;
+    box-shadow: #333 0px 0px 10px 10px;
+}
+video{
+    width: 100%;
+    height: auto;
+    box-shadow: #003 0px 0px 10px 10px;
+}
+.disclaimer{
+    font-size: 0.8em;
+    color: gray;
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+
+/* Tablet */
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+    .container {
+        display: grid;
+        grid-template-columns: 20% 80%;
+        grid-template-areas:
+            "nav main"
+            "nav aside";
+    }
+
+    nav {
+        grid-area: nav;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    main {
+        grid-area: main;
+        background-color: white;
+        padding: 20px;
+        width: auto;
+    }
+
+    aside {
+        grid-area: aside;
+        background-color: beige;
+        width: auto;
+        margin-left: 20px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+    main, aside, nav{
+        width: 100%;
+        margin: 0;
+    }
+    aside, nav{
+        margin-bottom: 20px;
+    }
+    nav{
+        padding: 0;
+        position: relative;
+        height: auto;
+        text-align: center;
+    }
+    nav div{
+        padding: 0;
+    }
+}
